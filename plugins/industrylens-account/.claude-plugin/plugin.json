@@ -1,0 +1,15 @@
+{
+  "name": "industrylens-account",
+  "description": "Your IndustryLens account, in any AI agent: list tracked competitors, read battlecards, ask questions, and compare competitors — scoped to your account via OAuth.",
+  "version": "0.1.0",
+  "author": { "name": "IndustryLens", "email": "team@industrylens.com" },
+  "homepage": "https://industry-lens.com/mcp",
+  "license": "MIT",
+  "keywords": ["competitive-intelligence", "battlecards", "account"],
+  "mcpServers": {
+    "industrylens": {
+      "type": "http",
+      "url": "https://api.industry-lens.com/mcp"
+    }
+  }
+}

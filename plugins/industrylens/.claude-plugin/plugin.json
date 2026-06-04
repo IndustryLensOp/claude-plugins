@@ -1,0 +1,15 @@
+{
+  "name": "industrylens",
+  "description": "Public competitive-intelligence tools from IndustryLens: competitor profiles, recent strategic moves, find competitors, and browse published reports & comparisons. No auth required.",
+  "version": "0.1.0",
+  "author": { "name": "IndustryLens", "email": "team@industrylens.com" },
+  "homepage": "https://industry-lens.com/mcp",
+  "license": "MIT",
+  "keywords": ["competitive-intelligence", "sales-intelligence", "market-research", "b2b-saas"],
+  "mcpServers": {
+    "industrylens": {
+      "type": "http",
+      "url": "https://api.industry-lens.com/mcp/public"
+    }
+  }
+}
